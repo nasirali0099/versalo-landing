@@ -1,0 +1,129 @@
+---
+const canonical = 'https://nasirali0099.github.io/versalo-landing/';
+const title = 'Versalo | Sell in 30 languages by Friday';
+const description = 'Translate your Shopify store into 30 languages in one click. Make your products easier to discover and shop worldwide with the Versalo Starter plan for $19/month.';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Versalo" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={canonical + 'social-card.png'} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Versalo — Sell in 30 languages by Friday" />
+    <meta property="og:url" content={canonical} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#f7f8f2" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script is:inline src="./signup.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap navigation">
+        <a href="./" class="brand" aria-label="Versalo homepage"><span class="brand-icon" aria-hidden="true">V</span>Versalo<span class="brand-dot">.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#benefits" class="nav-link">Benefits</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#signup" class="button button-small">Get started <span aria-hidden="true">→</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="indicator"></span> Built for Shopify stores</p>
+          <h1 id="hero-title">Sell in 30 languages by Friday</h1>
+          <p class="lead">Your next customer might speak a different language. Translate your Shopify store in one click and give more shoppers a reason to make themselves at home.</p>
+          <a href="#signup" class="button primary">Get started for $19/month <span aria-hidden="true">→</span></a>
+          <p class="hero-note">One store. More languages. A simpler way to grow.</p>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of a Shopify store being translated into multiple languages" role="img">
+          <div class="preview-top"><span class="preview-mark"></span><span>Store translation</span><span class="preview-pill">Example</span></div>
+          <div class="preview-store">
+            <div class="shop-top"><span>studio<span class="brand-dot">.</span></span><span class="language-select">English ▾</span></div>
+            <div class="shop-content">
+              <div class="sample-product" aria-hidden="true"><span class="product-cover"><span class="bottle"></span></span></div>
+              <div class="shop-copy"><span class="shop-label">Everyday essentials</span><strong>Made for every day.</strong><span class="shop-line"></span><span class="shop-line short"></span><span class="shop-button">Shop collection</span></div>
+            </div>
+          </div>
+          <div class="translation-arrow" aria-hidden="true">↓</div>
+          <div class="language-panel">
+            <div class="language-title"><span>30 languages</span><span class="active-status"><span class="indicator"></span> Ready to translate</span></div>
+            <div class="language-grid"><span>🇫🇷 Français</span><span>🇪🇸 Español</span><span>🇩🇪 Deutsch</span><span>🇯🇵 日本語</span><span>🇧🇷 Português</span><span class="more">+ 25 more</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="benefits" class="benefits" aria-labelledby="benefits-title">
+        <div class="wrap">
+          <p class="section-kicker">Why Versalo?</p>
+          <h2 id="benefits-title">Make your store feel local, everywhere.</h2>
+          <div class="benefit-grid">
+            <article class="benefit">
+              <span class="benefit-icon" aria-hidden="true">→</span>
+              <h3>Reach more shoppers</h3>
+              <p>Open your storefront to people who browse in different languages, without creating 30 separate websites.</p>
+            </article>
+            <article class="benefit">
+              <span class="benefit-icon" aria-hidden="true">Aa</span>
+              <h3>Help customers shop confidently</h3>
+              <p>Let shoppers read product information in a language they understand, from first discovery to the buying decision.</p>
+            </article>
+            <article class="benefit">
+              <span class="benefit-icon" aria-hidden="true">✓</span>
+              <h3>Spend less time translating</h3>
+              <p>Start with one click instead of copying pages into separate translation tools. Keep your attention on running your store.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="conversion wrap" id="pricing" aria-labelledby="pricing-title">
+        <div class="conversion-copy">
+          <p class="section-kicker">Simple pricing</p>
+          <h2 id="pricing-title">Start small. Reach the world.</h2>
+          <p>One clear plan for store owners ready to speak to more customers.</p>
+          <article class="pricing-card" aria-label="Starter pricing">
+            <div class="pricing-top"><h3>Starter</h3><span class="plan-pill">For Shopify stores</span></div>
+            <p class="price"><strong>$19</strong><span>/month</span></p>
+            <ul><li>Translate into 30 languages</li><li>One-click store translation</li><li>Built for Shopify store owners</li></ul>
+          </article>
+        </div>
+        <div class="signup-card" id="signup">
+          <h2>Get started</h2>
+          <p>Enter your details to try the signup demo.</p>
+          <form id="signup-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" name="name" id="name" autocomplete="name" placeholder="Your name" required maxlength="100" aria-describedby="name-error" />
+              <p id="name-error" class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" name="email" id="email" autocomplete="email" placeholder="you@example.com" required maxlength="254" aria-describedby="email-error" />
+              <p id="email-error" class="field-error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="button primary full">Sign up for Starter <span aria-hidden="true">→</span></button>
+            <p class="success" id="signup-success" role="status" aria-live="polite" hidden>Thanks! Your signup was successful.</p>
+            <noscript><p class="noscript">Please enable JavaScript to use the signup demo.</p></noscript>
+          </form>
+          <p class="privacy-note">This is a demo signup. Your details are not stored or sent to a server.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><a href="./" class="brand"><span class="brand-icon" aria-hidden="true">V</span>Versalo<span class="brand-dot">.</span></a><p>Fictional product landing page · Built for the ConveyThis work sample.</p></div>
+    </footer>
+  </body>
+</html>
